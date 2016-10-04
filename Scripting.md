@@ -6,9 +6,9 @@ There are 2 main types of objects in the editor: Meshes and Points. Points are n
 
 Through an object's properties (viewed by pressing `Enter` and updated with `u`, see above) you can control the behavior of Entities generated from the objects. A list of properties is below.
 
-## Properties
+# Properties
 
-### For all types of objects
+## For all types of objects
 
 - `position`: The position of the object in 3d space
 - `rotation`: The orientation of the object about the X, Y, and Z axes
@@ -16,19 +16,19 @@ Through an object's properties (viewed by pressing `Enter` and updated with `u`,
 - `script`: A script that will be run before the Entity is created
 - `constructor`: If provided, this will be used to create the entity. This should be a expression that returns an Entity. If not provided, a default one may be used instead.
 
-### For mesh objects
+## For mesh objects
 
 - `generateVisibleMesh`: Whether a `threelib.sim.graphics.RenderMesh` should be created as a child of the Entity, allowing to be visible in the game.
 - `visible`: Whether the RenderMesh should be drawn. This value can change.
 
 There are some other properties but they are currently not implemented.
 
-### For the world
+## For the world
 
 - `script`: A script to be run before the world is built
 - `externalScripts`: A list of script names, separated by commas, to also be run before the world is built. The names are relative to the `scripts` subdirectory of the game directory, and should not have extensions.
 
-## The camera
+# The camera
 
 The camera is a special Entity in the game world - it points towards the view that is shown on the screen. You can create one by making a Point in the editor and giving it the name `cam`, optionally with extra scripts. By default, an Entity at the origin facing negative-X is used.
 
