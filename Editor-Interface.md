@@ -38,19 +38,19 @@ When in adjust mode (see below), the status bar will show:
 - `` ` `` to save
 - Right click, then use the mouse and `WASDQE` keys to fly around. Use the mouse wheel to control fly speed.
 - `nb` to create a New Box and enter translate-adjust mode to move it (see below)
-- `np` to create a New Point and enter translate-adjust mode to move it. See the Scripting section for more information on Points.
+- `np` to create a New Point and enter translate-adjust mode to move it. See the [[Scripting|Scripting]] page for more information on Points.
 - Left click to select objects; hold shift to select multiple.
 - `mv` to switch to Vertex select mode, `mf` for Face select and `mo` for Object select mode (default)
 - `a` to select none or All objects
 - `Backspace` to delete objects
 - `c` to duplicate ("Copy") selected objects and enter translate-adjust mode to move them (see below)
-- `Enter` to edit the properties of selected objects using your default text editor. When you are finished editing properties and have saved the file, press `u` ("Update") with the same objects selected to update their properties. If nothing is selected world properties will be edited. See the Scripting section for more information on properties.
+- `Enter` to edit the properties of selected objects using your default text editor. When you are finished editing properties and have saved the file, press `u` ("Update") with the same objects selected to update their properties. If nothing is selected world properties will be edited. See the [[Scripting|Scripting]] page for more information on properties.
 - `g` to enter translate ("Grab") adjust mode for the selected objects (see below)
 - `r` to enter Rotate adjust mode
 - `s Enter` to enter reSize adjust mode, which changes the dimensions of the selected object(s). Before pressing Enter you can type any of the letters `nsewtb` (North South East West Top Bottom). With these you can choose to resize in just one direction along an axis.
 - `Shift-s Enter` to enter Scale adjust mode. You can use the same direction letters as in Resize.
 - `o` to adjust the Origins of selected objects in adjust mode
-- `t` to set the parent of selected objects ("Tie" them to a parent). The most recently selected object will become the parent for the rest. See the Scripting section for more information on parents and children.
+- `t` to set the parent of selected objects ("Tie" them to a parent). The most recently selected object will become the parent for the rest. See the [[Scripting|Scripting]] page for more information on parents and children.
 - `Shift-t` to remove the parents for all of the selected objects
 - `,` to select the parents of the selected objects. `Shift-,` to add to the existing selection.
 - `.` to select the children of the selected objects. `Shift-.` to add to the existing selection.
@@ -68,7 +68,7 @@ three is designed to work with only closed, "solid" meshes. This means that you 
 - `Shift-k` to use the selected meshes to "carve" into all other meshes
 
 ### Materials
-- `Shift-p path/to/texture Enter` to choose the current material. The texture must be in the the `materials` subdirectory of the game directory. The file extension should not be given. Even if you are on Windows you must use `/` as a path separator and match the case of the file name. Textures can sometimes take a while to transfer to OpenGL, during which the editor will be unresponsive.
+- `Shift-p path/to/texture Enter` to choose the current material. The texture must be in the the `materials` subdirectory of the [[game directory|Game-Directory]]. The file extension should not be given. Even if you are on Windows you must use `/` as a path separator and match the case of the file name. Textures can sometimes take a while to transfer to OpenGL, during which the editor will be unresponsive.
 - `p` to "Paint" the current material on the selected faces or objects
 - `Shift-p Enter` to reload the current material's texture. Everything with that material will be updated.
 - `fg`, `fr`, or `fs` to enter translate, rotate, or scale adjust mode to align the face's material in 2 dimensions
