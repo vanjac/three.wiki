@@ -5,4 +5,4 @@ The structure of the game directory:
 - `scripts` folder: Contains Python 3 script files (`.py`). Scripts are added to the world through the `externalScripts` property.
 - `maps` folder: Contains map files created by the editor (no extension).
 - `maps.txt`: A text file that lists all of the maps in the final game, in order, one map name per line. Map names are paths relative to the `maps` directory. Having a map listed here allows you to reference it by its number (starts at 1) instead of its name. The list doesn't need to include all maps.
-- `propsTemp.txt`: A temporary file created by the editor for editing properties of objects using your default text editor.
+- [[propsTemp.txt|propsTemp.txt]]: A temporary file created by the editor for editing properties of objects using your default text editor.
