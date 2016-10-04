@@ -44,7 +44,7 @@ When in adjust mode (see below), the status bar will show:
 - `a` to select none or All objects
 - `Backspace` to delete objects
 - `c` to duplicate ("Copy") selected objects and enter translate-adjust mode to move them (see below)
-- `Enter` to edit the properties of selected objects using your default text editor. When you are finished editing properties and have saved the file, press `u` ("Update") with the same objects selected to update their properties. If nothing is selected world properties will be edited. See the [[Scripting|Scripting]] page for more information on properties.
+- `Enter` to edit the properties of selected objects using your default text editor. See the [[propsTemp.txt|propsTemp.txt]] page for a description of the syntax. When you are finished editing properties and have saved the file, press `u` ("Update") with the same objects selected to update their properties. If nothing is selected world properties will be edited. See the [[Scripting|Scripting]] page for more information on properties.
 - `g` to enter translate ("Grab") adjust mode for the selected objects (see below)
 - `r` to enter Rotate adjust mode
 - `s Enter` to enter reSize adjust mode, which changes the dimensions of the selected object(s). Before pressing Enter you can type any of the letters `nsewtb` (North South East West Top Bottom). With these you can choose to resize in just one direction along an axis.
