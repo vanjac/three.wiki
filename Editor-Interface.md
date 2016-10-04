@@ -1,4 +1,4 @@
-## HUD
+# HUD
 
 On the screen you will see:
 - A framerate count in the top left corner
@@ -11,7 +11,7 @@ When you select an object some more indicators will appear:
 - A pink line to the object's parent, if it exists
 - Light-blue lines to the object's children, if any
 
-### Status bar
+## Status bar
 
 By default, the status bar will show:
 - The selection mode (Object/Face/Vertex) and the number of things selected
@@ -31,9 +31,9 @@ When in adjust mode (see below), the status bar will show:
 - `Snap` if grid snapping is enabled, `Free` otherwise
 - Whether axis lock is enabled
 
-## Controls
+# Controls
 
-### General
+## General
 - `Esc` to cancel any operations
 - `` ` `` to save
 - Right click, then use the mouse and `WASDQE` keys to fly around. Use the mouse wheel to control fly speed.
@@ -55,7 +55,7 @@ When in adjust mode (see below), the status bar will show:
 - `,` to select the parents of the selected objects. `Shift-,` to add to the existing selection.
 - `.` to select the children of the selected objects. `Shift-.` to add to the existing selection.
  
-### Mesh Editing
+## Mesh Editing
 
 three is designed to work with only closed, "solid" meshes. This means that you can't delete faces or create a "hole" in the mesh. Using only the built-in editing tools it should be very difficult to create non-solid mesh, but if you do note that some of the mesh editing tools will not work properly with non-solid meshes.
 
@@ -67,13 +67,13 @@ three is designed to work with only closed, "solid" meshes. This means that you 
 - `k` with meshes selected to "clip" the selected meshes, using a plane to slice off part of them. Adjust mode is used to set a point on the clip plane, followed by the normal of the plane. The normal points in the direction of the half that is removed. 
 - `Shift-k` to use the selected meshes to "carve" into all other meshes
 
-### Materials
+## Materials
 - `Shift-p path/to/texture Enter` to choose the current material. The texture must be in the the `materials` subdirectory of the [[game directory|Game-Directory]]. The file extension should not be given. Even if you are on Windows you must use `/` as a path separator and match the case of the file name. Textures can sometimes take a while to transfer to OpenGL, during which the editor will be unresponsive.
 - `p` to "Paint" the current material on the selected faces or objects
 - `Shift-p Enter` to reload the current material's texture. Everything with that material will be updated.
 - `fg`, `fr`, or `fs` to enter translate, rotate, or scale adjust mode to align the face's material in 2 dimensions
 
-### Adjust Mode
+## Adjust Mode
 
 Adjust mode is used to translate, rotate, and scale objects. It has a completely different set of keyboard commands.
 
