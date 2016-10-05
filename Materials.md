@@ -1,3 +1,3 @@
-Any image file supported by [pillow](https://pillow.readthedocs.io/en/3.4.x/) can be the texture for a material. Material textures are stored in the `materials` directory (or subdirectories) in the [[game directory|Game-Directory]]. See the [[Editor Interface|Editor-Interface]] page for how to add materials to a world.
+Any image file supported by [pillow](https://pillow.readthedocs.io/en/3.4.x/) can be the texture for a material. Material textures are stored in the `materials` directory (or subdirectories) in the [[game directory|Game-Directory]]. See the [[Materials|Editor-Interface#materials]] section for how to add materials to a world.
 
 three expects textures to have dimensions that are powers of 2 (2, 4, 8, 16, 32...). If the width or height of the image is not a power of 2, the image will be scaled larger until it is. This may cause the image to be distorted. It is best to have images that are the correct size and not rely on this scaling.
