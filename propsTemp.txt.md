@@ -1,4 +1,4 @@
-`propsTemp.txt` is a temporary file for editing properties of an object with the default text editor. See the [[Editor Interface|Editor-Interface]] page for the controls for editing properties of objects, and the [[Scripting|Scripting]] page for a description of the functions of each property.
+`propsTemp.txt` is a temporary file created by the editor for editing properties of an object with your default text editor. See the [[Editor Interface|Editor-Interface]] page for the controls for editing properties of objects, and the [[Scripting|Scripting]] page for a description of the functions of each property.
 
 Most properties are single line properties, with the format `propertyName=value`. Properties can optionally have multiple lines of text for the value - this is used mostly for inline scripts. The syntax for this is:
 
