@@ -2,7 +2,7 @@
 
 On the screen you will see:
 - A framerate count in the top left corner
-- A status bar on the bottom (see below)
+- A status bar on the bottom (see [Status bar](#status-bar))
 - Mini-axes in the bottom right corner. These show the direction you are currently looking, even when the real axes aren't visible. Red is X, green is Y, and blue is Z.
 
 When you select an object some more indicators will appear:
@@ -23,7 +23,7 @@ By default, the status bar will show:
 - The current command being typed, if it is more than a single keystroke
 - Occasionally additional instructions
 
-When in adjust mode (see below), the status bar will show:
+When in adjust mode (see [Adjust Mode](#adjust-mode)), the status bar will show:
 - A description of what is being adjusted
 - The values of the X, Y, and Z axes. If in relative mode, these will be relative to the starting position; if in absolute mode, these will be absolute numbers.
 - The two selected axes to adjust
@@ -37,15 +37,15 @@ When in adjust mode (see below), the status bar will show:
 - `Esc` to cancel any operations
 - `` ` `` to save
 - Right click, then use the mouse and `WASDQE` keys to fly around. Use the mouse wheel to control fly speed.
-- `nb` to create a New Box and enter translate-adjust mode to move it (see below)
+- `nb` to create a New Box and enter translate-adjust mode to move it (see [Adjust Mode](#adjust-mode))
 - `np` to create a New Point and enter translate-adjust mode to move it. See the [[Scripting|Scripting]] page for more information on Points.
 - Left click to select objects; hold shift to select multiple.
 - `mv` to switch to Vertex select mode, `mf` for Face select and `mo` for Object select mode (default)
 - `a` to select none or All objects
 - `Backspace` to delete objects
-- `c` to duplicate ("Copy") selected objects and enter translate-adjust mode to move them (see below)
+- `c` to duplicate ("Copy") selected objects and enter translate-adjust mode to move them (see [Adjust Mode](#adjust-mode))
 - `Enter` to edit the properties of selected objects using your default text editor. See the [[propsTemp.txt|propsTemp.txt]] page for a description of the syntax. When you are finished editing properties and have saved the file, press `u` ("Update") with the same objects selected to update their properties. If nothing is selected world properties will be edited. See the [[Scripting|Scripting]] page for more information on properties.
-- `g` to enter translate ("Grab") adjust mode for the selected objects (see below)
+- `g` to enter translate ("Grab") adjust mode for the selected objects (see [Adjust Mode](#adjust-mode))
 - `r` to enter Rotate adjust mode
 - `s Enter` to enter reSize adjust mode, which changes the dimensions of the selected object(s). Before pressing Enter you can type any of the letters `nsewtb` (North South East West Top Bottom). With these you can choose to resize in just one direction along an axis.
 - `Shift-s Enter` to enter Scale adjust mode. You can use the same direction letters as in Resize.
