@@ -1,0 +1,36 @@
+three requires at least Python 3.4.
+
+# Windows installation
+- Install pillow: instructions for Windows [here](https://pillow.readthedocs.io/en/3.0.0/installation.html#windows-installation).
+- Install PyOpenGL and PyOpenGL_accelerate:
+  - First install freeglut:
+    - Download [here](http://www.transmissionzero.co.uk/software/freeglut-devel/) or somewhere else.
+    - Extract, put somewhere where you won't move it.
+    - Add it to the PATH environment variable. Go to: Control Panel > System and Security > System > Advanced system settings > Environment variables. Select PATH, click Edit, and click New in the resulting dialog. Copy in the path to the `bin` folder in the extracted freeglut archive.
+    - Restart your computer.
+  - Follow the instructions [here](http://pyopengl.sourceforge.net/documentation/installation.html).
+    - PyOpenGL_accelerate seems to have installation problems on Windows. It is optional.
+- Install pyautogui: 
+  - Make sure you have installed pillow first.
+  - Follow the Windows instructions [here](https://pyautogui.readthedocs.io/en/latest/install.html).
+
+# Mac installation
+- Install pillow:
+  - Run `xcode-select --install` in a Terminal first.
+  - Follow the Mac instructions [here](https://pillow.readthedocs.io/en/3.0.0/installation.html#os-x-installation).
+- Install PyOpenGL and PyOpenGL_accelerate: instructions [here](http://pyopengl.sourceforge.net/documentation/installation.html).
+- Install pyautogui: 
+  - Make sure you have installed pillow first.
+  - Follow the Mac instructions [here](https://pyautogui.readthedocs.io/en/latest/install.html).
+
+# Linux installation
+- Install pillow: instructions for Linux [here](https://pillow.readthedocs.io/en/3.0.0/installation.html#linux-installation).
+- Install PyOpenGL and PyOpenGL_accelerate:
+  - First use a package manager to install `python3-dev` (or `python3-devel`), and `freeglut` (or equivalent).
+    - On Fedora, you might need to run `dnf install redhat-rpm-config` first.
+  - Follow the instructions [here](http://pyopengl.sourceforge.net/documentation/installation.html).
+- Install pyautogui: 
+  - Make sure you have installed pillow first.
+  - Follow the Linux instructions [here](https://pyautogui.readthedocs.io/en/latest/install.html).
+    - The instructions refer to `python3-tk`, which may be called `python3-tkinter` instead; and `python3-dev`, which may be called `python3-devel` instead. 
+    - If you get an Xlib error on the last step, type `xhost +` before you try to install it again. ([reference](https://ubuntuforums.org/showthread.php?t=2290602))
