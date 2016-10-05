@@ -26,7 +26,7 @@ There are some other properties but they are currently not implemented.
 ## For the world
 
 - `script`: A script to be run before the world is built
-- `externalScripts`: A list of script names, separated by commas, to also be run before the world is built. The names are relative to the `scripts` subdirectory of the [[game directory|Game-Directory]], and should not have extensions.
+- `externalScripts`: A list of script names, separated by commas, to also be run before the world is built. The names are relative to the `scripts` subdirectory of the [[game directory|Game-Directory]], and should not have extensions. The `default` script is added by default.
 
 # The camera
 
