@@ -1,5 +1,7 @@
 Game directories contain all the data needed for a complete game, including maps, textures, materials, and scripts. A sample game directory with some useful materials is included in the `gameDirTemplate` directory.
 
+Even if you are on Windows, all paths used in three must use `/` as a path separator, and must match the case of the file names.
+
 The structure of the game directory:
 - [[materials|Materials]] folder: Contains material files (any image file). These can be nested in subdirectories.
 - [[scripts|Scripting]] folder: Contains Python 3 script files (`.py`). Scripts are added to the world through the [[externalScripts|Scripting#for-the-world]] property.
