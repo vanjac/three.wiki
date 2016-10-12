@@ -2,7 +2,7 @@ Objects created in the editor correspond to objects that are added to the game w
 
 There are various tools available in the editor to control the creation of Entities. Setting the parents and children of objects (using the `t` command and others, see [[Editor Interface|Editor-Interface#general]]) will cause the same parent-child relationships to be set up in the game world.
 
-There are 2 main types of objects in the editor: Meshes and Points. Points are normally invisible to the player, but through the parent-child system they can control other objects, and you can assign custom scripts to them. Meshes are automatically given a child RenderMesh object (`threelib.sim.graphics.RenderMesh`), which is a special entity that is drawn on the screen.
+There are 2 main types of objects in the editor: Meshes and Points. Points are normally invisible to the player, but through the parent-child system they can control other objects, and you can assign custom scripts to them.
 
 Through an object's properties (viewed by pressing `Enter` and updated with `u`, see [[Editor Interface|Editor-Interface#general]]) you can control the behaviour of Entities generated from the objects. A list of properties is below.
 
@@ -18,8 +18,10 @@ Through an object's properties (viewed by pressing `Enter` and updated with `u`,
 
 ## For mesh objects
 
-- `generateVisibleMesh`: Whether a `threelib.sim.graphics.RenderMesh` should be created as a child of the Entity, allowing to be visible in the game.
-- `visible`: Whether the RenderMesh should be drawn. This value can change.
+- `generateVisibleMesh`: Whether a `threelib.sim.graphics.RenderMesh` should be created as a child of the Entity, allowing the mesh to be visible in the game.
+- `visible`: Whether the RenderMesh should be drawn. This value can change during the game.
+- `generateCollision`: Whether a `threelib.sim.playerPhysics.CollisionMesh` should be created as a child of the Entity, allowing the player to walk on and collide with the mesh.
+- `collisionEnabled`: Whether collision is enabled for the CollisionMesh. This value can change during the game.
 
 There are some other properties but they are currently not implemented.
 
