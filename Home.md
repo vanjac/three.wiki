@@ -10,7 +10,11 @@ To use three, you need a [[game directory|Game-Directory]] to work with. Game di
 
 To start three, type `python3 three.py path/to/game/dir mapName`. `mapName` is relative to the `maps` folder in the game directory; if the map does not exist, it will be created. You can also specify a map number instead - this will look up names in [[maps.txt|Game-Directory]] (starts at 1).
 
-By default, three starts in Run Mode, which starts the game with the specified map. To start the map editor instead, use the `-edit` flag.
+## Run Mode
+By default, three starts in Run Mode, which starts the game with the specified map. While the game is running the mouse will be locked in the window and hidden. Press escape to unlock and show the mouse if you would like to close the window.
+
+## Edit Mode
+To start the map editor, add the `-edit` flag.
 
 Try navigating to the root of this repository and typing `python3 three.py gameDirTemplate 1 -edit`. If a window appears with green and blue lines and some text at the bottom, it worked.
 
