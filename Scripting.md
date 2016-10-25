@@ -36,7 +36,7 @@ There are some other properties but they are currently not implemented.
 
 # The camera
 
-The camera is a special Entity in the game world - it points towards the view that is shown on the screen. You can create one by making a Point in the editor and giving it the name `cam`, optionally with extra scripts. By default, an Entity at the origin facing negative-X is used.
+The camera is a special Entity in the game world - it points towards the view that is shown on the screen. You can create one by making a Point in the editor and giving it the name `cam`, optionally with extra scripts. By default, an Entity at the origin facing positive-X is used.
 
 # makePlayer()
 The included `default.py` script has a useful utility function: `makePlayer()`. If you set the `constructor` property of a Point to `makePlayer()`, it will automatically be set as the main camera, and a first person player with controls and collision detection will be created. Since this function is in a script in the game directory, you can customize it for each game.
