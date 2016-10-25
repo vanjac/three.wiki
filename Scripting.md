@@ -20,8 +20,10 @@ Through an object's properties (viewed by pressing `Enter` and updated with `u`,
 
 - `generateVisibleMesh`: Whether a `threelib.sim.graphics.RenderMesh` should be created as a child of the Entity, allowing the mesh to be visible in the game.
 - `visible`: Whether the RenderMesh should be drawn. This value can change during the game.
+
 - `generateCollision`: Whether a `threelib.sim.playerPhysics.CollisionMesh` should be created as a child of the Entity, allowing the player to walk on and collide with the mesh.
 - `collisionEnabled`: Whether collision is enabled for the CollisionMesh. This value can change during the game.
+- `isSolid`: Whether the CollisionMesh should block player movement. If False, the player can move through the object (`floorStartTouchAction` will be called when it starts touching the object and `floorEndTouchAction` when it stops).
 - `floorStartTouchAction`: Python code that is called when the player starts walking on this object
 - `floorEndTouchAction`: Python code that is called when the player stops walking on this object
 - `ceilingCollideAction`: Python code that is called when the player's head hits this object
