@@ -27,7 +27,7 @@ Through an object's properties (viewed by pressing `Enter` and updated with `u`,
 - `floorStartTouchAction`: Python code that is called when the player starts walking on this object
 - `floorEndTouchAction`: Python code that is called when the player stops walking on this object
 - `ceilingCollideAction`: Python code that is called when the player's head hits this object
-- `wallCollideAction`: Python code that is called *repeatedly* when the player tries to walk into this object
+- `wallCollideAction`: Python code that is called when the player tries to walk into the side of this object
 
 There are some other properties but they are currently not implemented.
 
