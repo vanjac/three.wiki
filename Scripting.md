@@ -29,7 +29,9 @@ Through an object's properties (viewed by pressing `Enter` and updated with `u`,
 - `ceilingCollideAction`: Python code that is called when the player's head hits this object
 - `wallCollideAction`: Python code that is called when the player tries to walk into the side of this object
 
-There are some other properties but they are currently not implemented.
+- `generateRayCollision`: Whether a `threelib.sim.rayCollision.RayCollisionMesh` should be created as the child of the entity, allowing ray collision tests like the player "use" button to collide with the object.
+- `rayCollisionEnabled`: Whether ray collision is enabled for the RayCollisionMesh. This value can change during the game.
+- `useAction`: The action that should be run when the player looks towards the RayCollisionMesh for this object and pressed the "use" button. This is not built in to the editor, but expected to be added in script using ray collision.
 
 ## For the world
 
@@ -42,3 +44,6 @@ The camera is a special Entity in the game world - it points towards the view th
 
 # makePlayer()
 The included `default.py` script has a useful utility function: `makePlayer()`. If you set the `constructor` property of a Point to `makePlayer()`, it will automatically be set as the main camera, and a first person player with controls and collision detection will be created. Since this function is in a script in the game directory, you can customize it for each game.
+
+# The World
+`world` is a special variable available to scripts that is set to the `threelib.world.World` object that represents the game world. Look at the documentation for this object for useful utility functions.
