@@ -1,3 +1,5 @@
+The built in Sphinx documentation is a useful reference for the scripting interface - see the README.
+
 Objects created in the editor correspond to objects that are added to the game world, represented by the `threelib.world.World` object. Most of the time these are Entities (`threelib.sim.base.Entity`), which represent objects in 3d space with a position and rotation. Entities can have a parent and children - when the parent moves, the children move along with it.
 
 There are various tools available in the editor to control the creation of Entities. Setting the parents and children of objects (using the `t` command and others, see [[Editor Interface|Editor-Interface#general]]) will cause the same parent-child relationships to be set up in the game world.
