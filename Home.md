@@ -1,6 +1,4 @@
-Welcome to the three wiki!
-
-When three is finished, it will be a 3d game engine with a map editor, written in Python and with Python scripting. But right now it is nowhere near finished.
+Welcome to the three wiki! three is a 3d game engine with a map editor, written in Python and with Python scripting. It still has a lot of bugs and missing features - see the [issues](https://github.com/vanjac/three/issues) page.
 
 Instructions to install three are [[here|Installation]].
 
