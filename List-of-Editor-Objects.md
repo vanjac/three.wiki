@@ -1,6 +1,6 @@
 See the [[Scripting|Scripting]] page for a description of editor objects and properties. And look at the documentation for each of these classes for more information (see the README).
 
-- The World: `threelib.edit.base.WorldObject`
+- [[The World|World]]: `threelib.edit.base.WorldObject`
 - Point: `threelib.edit.objects.ScriptPointObject`
 - Mesh: `threelib.edit.objects.SolidMeshObject`
 - [[Directional Light|Lighting]]: `threelib.edit.objects.DirectionalLightObject`
