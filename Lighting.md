@@ -7,7 +7,7 @@ There are three types of lights (see the [[Editor Interface|Editor-Interface]] p
 - Positional lights emit light from a single point in all directions. Their direction in the editor doesn't matter. Create them with `nlp`.
 - Spot lights emit light from a single point in a certain direction. The light spreads out in a cone shape. Create them with `nls`.
 
-In the game [[World|World]], lights are stored in the `directionalLights`, `positionalLights`, and `spotLights` lists - see the `threelib.world.World` documentation.
+In the editor, lights are represented by `threelib.edit.objects.DirectionalLightObject` and `PositionalLightObject` and `SpotLightObject`. In the game they are represented by `threelib.sim.lighting.DirectionalLight` and `PositionalLight` and `SpotLight`. In the game [[World|World]], lights are stored in the `directionalLights`, `positionalLights`, and `spotLights` lists - see the `threelib.world.World` documentation.
 
 # Properties of lights
 Lights are Points, so they have [[the same properties for scripting as Points|Scripting#properties]].
