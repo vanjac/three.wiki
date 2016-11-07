@@ -8,6 +8,6 @@ There are three types of lights (see the [[Editor Interface|Editor-Interface]] p
 - Spot lights emit light from a single point in a certain direction. The light spreads out in a cone shape.
 
 # Properties of lights
-Lights are Points, so they have [[the same properties for scripting as Points|Scripting#Properties]].
+Lights are Points, so they have [[the same properties for scripting as Points|Scripting#properties]].
 
 TODO: describe properties of lights
