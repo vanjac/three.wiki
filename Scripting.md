@@ -8,7 +8,7 @@ Objects created in the editor correspond to objects that are added to the World.
 
 There are various tools available in the editor to control the creation of Entities. Setting the parents and children of objects (using the `t` command and others, see [[Editor Interface|Editor-Interface#general]]) will cause the same parent-child relationships to be set up in the game world.
 
-There are 2 main types of objects in the editor: Meshes and Points. Points are normally invisible to the player, but through the parent-child system they can control other objects, and you can assign custom scripts to them.
+There are 2 main types of objects in the editor: Meshes and Points. Points are normally invisible to the player, but through the parent-child system they can control other objects, and you can assign custom scripts to them. See the [[List of Editor Objects|List-of-Editor-Objects]] page for a full list of object types, with more details.
 
 Through an object's properties (viewed by pressing `Enter` and updated with `u`, see [[Editor Interface|Editor-Interface#general]]) you can control the behaviour of Entities generated from the objects. A list of properties is below.
 
@@ -22,22 +22,8 @@ Through an object's properties (viewed by pressing `Enter` and updated with `u`,
 - `script`: A script that will be run before the Entity is created
 - `constructor`: If provided, this will be used to create the entity. This should be a expression that returns an Entity. If not provided, a default one may be used instead.
 
-## For mesh objects
-
-- `generateVisibleMesh`: Whether a `threelib.sim.graphics.RenderMesh` should be created as a child of the Entity, allowing the mesh to be visible in the game.
-- `visible`: Whether the RenderMesh should be drawn. This value can change during the game.
-
-- `generateCollision`: Whether a `threelib.sim.playerPhysics.CollisionMesh` should be created as a child of the Entity, allowing the player to walk on and collide with the mesh.
-- `collisionEnabled`: Whether collision is enabled for the CollisionMesh. This value can change during the game.
-- `isSolid`: Whether the CollisionMesh should block player movement. If False, the player can move through the object (`floorStartTouchAction` will be called when it starts touching the object and `floorEndTouchAction` when it stops).
-- `floorStartTouchAction`: Python code that is called when the player starts walking on this object
-- `floorEndTouchAction`: Python code that is called when the player stops walking on this object
-- `ceilingCollideAction`: Python code that is called when the player's head hits this object
-- `wallCollideAction`: Python code that is called when the player tries to walk into the side of this object
-
-- `generateRayCollision`: Whether a `threelib.sim.rayCollision.RayCollisionMesh` should be created as the child of the entity, allowing ray collision tests like the player "use" button to collide with the object.
-- `rayCollisionEnabled`: Whether ray collision is enabled for the RayCollisionMesh. This value can change during the game.
-- `useAction`: The action that should be run when the player looks towards the RayCollisionMesh for this object and pressed the "use" button. This is not built in to the editor, but expected to be added in script using ray collision.
+## Others
+For properties for other objects, see the [[List of Editor Objects|List-of-Editor-Objects]] page.
 
 # The camera
 The camera is a special Entity in the game world - it points towards the view that is shown on the screen. You can create one by making a Point in the editor and giving it the name `cam`, optionally with extra scripts. By default, an Entity at the origin facing positive-X is used.
