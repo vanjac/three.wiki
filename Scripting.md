@@ -39,11 +39,6 @@ Through an object's properties (viewed by pressing `Enter` and updated with `u`,
 - `rayCollisionEnabled`: Whether ray collision is enabled for the RayCollisionMesh. This value can change during the game.
 - `useAction`: The action that should be run when the player looks towards the RayCollisionMesh for this object and pressed the "use" button. This is not built in to the editor, but expected to be added in script using ray collision.
 
-## For the world
-
-- `script`: A script to be run before the world is built
-- `externalScripts`: A list of script names, separated by commas, to also be run before the world is built. The names are relative to the `scripts` subdirectory of the [[game directory|Game-Directory]], and should not have extensions. The `default` script is added by default.
-
 # The camera
 The camera is a special Entity in the game world - it points towards the view that is shown on the screen. You can create one by making a Point in the editor and giving it the name `cam`, optionally with extra scripts. By default, an Entity at the origin facing positive-X is used.
 
