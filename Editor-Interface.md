@@ -39,7 +39,7 @@ When in adjust mode (see [Adjust Mode](#adjust-mode)), the status bar will show:
 - Right click, then use the mouse and `WASDQE` keys to fly around. Use the mouse wheel to control fly speed.
 - `nb` to create a New Box and enter translate-adjust mode to move it (see [Adjust Mode](#adjust-mode))
 - `np` to create a New Point and enter translate-adjust mode to move it. See the [[Scripting|Scripting]] page for more information on Points.
-- `nld`, `nlp`, `nls` to create a new Directional-Light, Positional-Light, or Spot-Light.
+- `nld`, `nlp`, `nls` to create a new Directional-Light, Positional-Light, or Spot-Light. See the [[Lighting|Lighting]] page.
 - Left click to select objects; hold shift to select multiple.
 - `mv` to switch to Vertex select mode, `mf` for Face select and `mo` for Object select mode (default)
 - `a` to select none or All objects
