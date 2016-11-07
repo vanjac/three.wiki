@@ -1,7 +1,7 @@
 The built in Sphinx documentation is a useful reference for the scripting interface - see the README.
 
 # The World
-The game world is represented by a `threelib.world.World` object. `world` is a special variable available to scripts that is set to the current World. Look at the documentation for this object for useful utility functions.
+`world` is a special variable available to scripts that is set to the current [[World|World]].
 
 # Editor Objects
 Objects created in the editor correspond to objects that are added to the World. Most of the time these are Entities (`threelib.sim.base.Entity`), which represent objects in 3d space with a position and rotation. Entities can have a parent and children - when the parent moves, the children move along with it. Look at the documentation of this class, and its superclass `threelib.sim.base.SimObject`, for more information.
