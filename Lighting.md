@@ -1,4 +1,4 @@
-Lights are used to illuminate the geometry of the game world. Without lights nothing will be visible.
+Lights are used to illuminate the geometry of the game world. Without lights everything will be fully lit.
 
 three currently supports lights but not shadows. Lights are also only applied to the vertices of faces, so large faces will have unrealistic lighting.
 
