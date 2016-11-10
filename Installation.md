@@ -28,7 +28,7 @@ three requires at least Python 3.4.
 - Install PyOpenGL and PyOpenGL_accelerate:
   - First use a package manager to install `python3-dev` (or `python3-devel`), and `freeglut` (or `freeglut-devel`, or equivalent).
     - On Fedora, you might need to run `dnf install redhat-rpm-config` first.
-  - Follow the instructions [here](http://pyopengl.sourceforge.net/documentation/installation.html). Replace `oip` with `pip3`.
+  - Follow the instructions [here](http://pyopengl.sourceforge.net/documentation/installation.html). Replace `pip` with `pip3`.
 - Install pyautogui: 
   - Make sure you have installed pillow first.
   - Follow the Linux instructions [here](https://pyautogui.readthedocs.io/en/latest/install.html).
