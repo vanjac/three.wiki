@@ -24,7 +24,7 @@ three requires at least Python 3.4.
   - Follow the Mac instructions [here](https://pyautogui.readthedocs.io/en/latest/install.html).
 
 # Linux installation
-- Install pillow: instructions for Linux [here](https://pillow.readthedocs.io/en/3.0.0/installation.html#linux-installation).
+- Install pillow: follow the instructions for Linux [here](https://pillow.readthedocs.io/en/3.0.0/installation.html#linux-installation). Then run `pip3 install pillow`.
 - Install PyOpenGL and PyOpenGL_accelerate:
   - First use a package manager to install `python3-dev` (or `python3-devel`), and `freeglut` (or equivalent).
     - On Fedora, you might need to run `dnf install redhat-rpm-config` first.
