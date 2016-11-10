@@ -39,4 +39,4 @@ If you have problems with pip "Permission denied" errors on any of these steps, 
   - Make sure you have installed pillow first.
   - Follow the Linux instructions [here](https://pyautogui.readthedocs.io/en/latest/install.html).
     - The instructions refer to `python3-tk`, which may be called `python3-tkinter` instead; and `python3-dev`, which may be called `python3-devel` instead. 
-    - If you get an Xlib error on the last step, type `xhost +` before you try to install it again. ([reference](https://ubuntuforums.org/showthread.php?t=2290602)). This problem can also occur if you try to run pip as the superuser. See above for an alternative.
+    - If you get an Xlib error on the last step, type `xhost +` before you try to install it again. ([reference](https://ubuntuforums.org/showthread.php?t=2290602)). This problem can also occur if you try to run pip as the superuser - instead of doing that, try using the `--user` flag for pip.
