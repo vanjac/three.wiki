@@ -12,8 +12,8 @@ There are various tools available in the editor to control the creation of Entit
 
 Through an object's properties (viewed by pressing `Enter` and updated with `u`, see [[Editor Interface|Editor-Interface#general]]) you can control the behavior of Entities generated from the objects. A list of properties is below. Look at the pages for [[specific editor objects|List-of-Editor-Objects]] for more properties for those objects.
 
-# Common properties for all types of objects
-
+# Properties
+Common properties for all types of objects.
 - `position`: The position of the object in 3d space
 - `rotation`: The orientation of the object about the X, Y, and Z axes
 - `name`: The name of the object. If you assign a constructor, this name will be available as a variable to all scripts.
