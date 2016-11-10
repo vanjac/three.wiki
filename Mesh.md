@@ -1,7 +1,7 @@
 In the editor, meshes are represented by `threelib.edit.objects.SolidMeshObject`. Create them with `nb`.
 
 Meshes created in the editor generate:
-- An entity with optional scripts
+- An [[entity|Scripting]] with optional scripts
 - Optionally a `threelib.sim.graphics.RenderMesh` as a child of the entity, allowing the mesh to be visible in the game.
 - Optionally a `threelib.sim.playerPhysics.CollisionMesh` as a child of the entity, allowing the player to walk on and collide with the mesh.
 - Optionally a `threelib.sim.rayCollision.RayCollisionMesh` as a child of the entity, allowing ray collision tests like the player "use" button to collide with the object.
