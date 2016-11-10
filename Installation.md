@@ -24,6 +24,7 @@ three requires at least Python 3.4.
   - Follow the Mac instructions [here](https://pyautogui.readthedocs.io/en/latest/install.html).
 
 # Linux installation
+If you have problems with pip "Permission denied" errors on any of these steps, you can try using either `sudo -H pip3 install the-package` or `pip3 install --user the-package`.
 - Install pillow: follow the instructions for Linux [here](https://pillow.readthedocs.io/en/3.0.0/installation.html#linux-installation). Then run `pip3 install pillow`.
 - Install PyOpenGL and PyOpenGL_accelerate:
   - First use a package manager to install `python3-dev` (or `python3-devel`), and `freeglut` (or `freeglut-devel`, or equivalent).
@@ -33,4 +34,4 @@ three requires at least Python 3.4.
   - Make sure you have installed pillow first.
   - Follow the Linux instructions [here](https://pyautogui.readthedocs.io/en/latest/install.html).
     - The instructions refer to `python3-tk`, which may be called `python3-tkinter` instead; and `python3-dev`, which may be called `python3-devel` instead. 
-    - If you get an Xlib error on the last step, type `xhost +` before you try to install it again. ([reference](https://ubuntuforums.org/showthread.php?t=2290602))
+    - If you get an Xlib error on the last step, type `xhost +` before you try to install it again. ([reference](https://ubuntuforums.org/showthread.php?t=2290602)). This problem can also occur if you try to run pip as the superuser. See above for an alternative.
