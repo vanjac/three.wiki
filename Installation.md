@@ -1,6 +1,9 @@
 three requires at least Python 3.4.
 
+Please let me know if you test these instructions, successfully or not, on another OS version.
+
 # Windows installation
+Tested on Windows 10.
 - Install pillow: instructions for Windows [here](https://pillow.readthedocs.io/en/3.0.0/installation.html#windows-installation).
 - Install PyOpenGL and PyOpenGL_accelerate:
   - First install freeglut:
@@ -15,6 +18,7 @@ three requires at least Python 3.4.
   - Follow the Windows instructions [here](https://pyautogui.readthedocs.io/en/latest/install.html).
 
 # Mac installation
+Tested on OS X 10.11.6.
 - Install pillow:
   - Run `xcode-select --install` in a Terminal first.
   - Follow the Mac instructions [here](https://pillow.readthedocs.io/en/3.0.0/installation.html#os-x-installation).
@@ -24,6 +28,7 @@ three requires at least Python 3.4.
   - Follow the Mac instructions [here](https://pyautogui.readthedocs.io/en/latest/install.html).
 
 # Linux installation
+Tested on Fedora 24 and openSUSE Leap 42.1.
 If you have problems with pip "Permission denied" errors on any of these steps, you can try using either `sudo -H pip3 install the-package` or `pip3 install --user the-package`.
 - Install pillow: follow the instructions for Linux [here](https://pillow.readthedocs.io/en/3.0.0/installation.html#linux-installation). Then run `pip3 install pillow`.
 - Install PyOpenGL and PyOpenGL_accelerate:
