@@ -4,6 +4,7 @@ On the screen you will see:
 - A framerate count in the top left corner
 - A status bar on the bottom (see [Status bar](#status-bar))
 - Mini-axes in the bottom right corner. These show the direction you are currently looking, even when the real axes aren't visible. Red is X, green is Y, and blue is Z.
+- A pink square showing where new objects will be created
 
 When you select an object some more indicators will appear:
 - A green square, showing the origin of the object
@@ -20,6 +21,7 @@ By default, the status bar will show:
   - For faces, the material name, and its translation (`Shift`), rotation, and scale
   - For vertices, the position of the vertex
 - The current material name (`Paint`)
+- The position where new objects will be created (`Create`)
 - The current command being typed, if it is more than a single keystroke
 - Occasionally additional instructions
 
