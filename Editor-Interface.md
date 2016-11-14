@@ -89,6 +89,7 @@ Adjust mode is used to translate, rotate, and scale objects. It has a completely
 - `s` to toggle Snap to grid. The grid is relative, so if you are already off the grid you will continue to be off the grid, but you will still move in grid size increments.
 - `a` to move to the nearest, Absolute grid point for the selected axes
 - `o` to jump to the Origin
+- `c` to jump to the Object Creation Position (pink square)
 - A number or math expression, terminated by an `x` `y` or `z`, to set the value of a certain axis.
 - `r` to toggle Relative / absolute coordinates when entering axis values. Relative coordinates are relative to the starting position. Absolute is relative to the origin.
 - `l` to toggle Axis Lock. When this is enabled, adjustments are made using only horizontal movement of the mouse, and they change all axes at once.
