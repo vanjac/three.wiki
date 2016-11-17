@@ -2,6 +2,8 @@ Welcome to the three wiki! three is a 3d game engine with a map editor, written 
 
 Instructions to install three are [[here|Installation]].
 
+After you install, you should try the [[Tutorial|Tutorial]] (currently unfinished).
+
 # Starting
 
 To use three, you need a [[game directory|Game-Directory]] to work with. Game directories contain all the data needed for a complete game, including maps, textures, materials, and scripts. See the [[Game Directory|Game-Directory]] page for more information. A sample game directory with some useful materials has been included in the `gameDirTemplate` directory.
