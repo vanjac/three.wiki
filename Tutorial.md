@@ -7,7 +7,7 @@ Make sure three is fully installed. Check the [[installation instructions|Instal
 You will need a [[game directory|Game-Directory]] for your game. Make a copy of the included `gameDirTemplate` directory, put it somewhere else and give it a new name. `gameDirTemplate` comes with some useful materials and scripts in it.
 
 # Start a new map
-Navigate to the root of this repository and start the editor with a new map by typing `python3 three.py path/to/your/game/dir 1 -edit`. The `1` refers to the first map in [[maps.txt|Game-Directory]], which in `gameDirTemplate` is called `map1`. If everything worked, a window should open with some blue and green lines and text at the bottom.
+In a terminal, navigate to the root of this repository and start the editor with a new map by typing `python3 three.py path/to/your/game/dir 1 -edit`. The `1` refers to the first map in [[maps.txt|Game-Directory]], which in `gameDirTemplate` is called `map1`. If everything worked, a window should open with some blue and green lines and text at the bottom.
 
 Make sure to keep the terminal window that you used to start three open and visible. Errors and important messages will be printed here, so check it occasionally.
 
@@ -19,5 +19,26 @@ Type `nb` while not flying to create a New Box. New objects are always created w
 
 Immediately after creating the box the editor enters Adjust Mode. You can move the cursor (which is hidden) to move the newly created box along the X-Y plane. If you'd like to move it along different axes, type them; for example, type `YZ` to start moving along the Y-Z plane, or `ZZ` to only adjust the Z axis. Click to place the box and exit adjust mode.
 
+# Resize the box
+Make sure the box is selected. You can click to select objects, or click the black background to deselect all objects. Objects turn transparent when they are selected.
+
+The box is going to be a floor to walk on, so it should be long, wide, and short. Type `s ENTER` to start resizing the object. This also uses Adjust Mode, so you can type different axes to scale them individually. Make the box long on the X and Y axes and short on the Z axis.
+
+# Create a point
+We're going to create a point for the player start position. Type `np` to create a New Point and enter Adjust Mode to move it. Like boxes, points are created wherever the pink square is.
+
+Position the point above the floor. The point represents the camera, so it should be at or above eye level so the player lands on the box and doesn't fall through it. The simulated player's eye level is 17 units above its feet (the units are supposed to be decimeters), so place the point 17 units or more above the box. At the bottom of the screen is the Status Bar, which will show the position of the point.
+
+# Create a player
+The point doesn't do anything yet. Press Enter to open the point's [[Properties|propsTemp.txt]] - they should open in a text editor. Change the line `constructor=` to `constructor=makePlayer()`. Then save the file, close it, and press `u` in the editor to update the Properties of the object.
+
+The `constructor` line is supposed to be Python code that returns an Entity. See the [[Scripting|Scripting]] page for more info.
+
+# Try the game
+First, save the map. three will *NOT* warn you if you have unsaved changes. Type ``` ` ``` to save.
+
+Close the window, and in the terminal type `python3 three.py path/to/your/game/dir 1`. This is the same command that you used to start the editor, but without the `-edit` flag, so it will start the game instead. If everything worked you should be able to look with the mouse, walk on the floor that you created with the `WASD` keys, fall off the floor, and jump using the Space bar.
+
+While you are in the game, the mouse is hidden. Press Escape to show the mouse; click in the game window to hide it again. When you are done press Escape and close the window.
 
 I will add more later...
