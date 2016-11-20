@@ -2,7 +2,7 @@ Welcome to the three wiki! three is a 3d game engine with a map editor, written 
 
 Instructions to install three are [[here|Installation]].
 
-After you install, you should try the [[Tutorial|Tutorial]] (currently unfinished).
+After you install, you should try the [[Tutorial|Tutorial]].
 
 # Starting
 
@@ -21,6 +21,8 @@ Try navigating to the root of this repository and typing `python3 three.py gameD
 You should keep the terminal window that you used to start three open. It is used for messages and errors.
 
 # More Information
+There's a [[Tutorial|Tutorial]] to get started with the editor.
+
 The [[Editor Interface|Editor-Interface]] page describes the user interface and keyboard shortcuts of the map editor.
 
 The [[Scripting|Scripting]] page describes how to use Python for game scripts.
