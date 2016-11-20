@@ -1,4 +1,4 @@
-This is a work in progress. You should probably just ignore this page for now.
+This is a work in progress.
 
 # Install three
 Make sure three is fully installed. Check the [[installation instructions|Installation]] page.
