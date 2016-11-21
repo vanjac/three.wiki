@@ -42,7 +42,7 @@ When in adjust mode (see [Adjust Mode](#adjust-mode)), the status bar will show:
 - `nb` to create a New [[Box|Mesh]] and enter translate-adjust mode to move it (see [Adjust Mode](#adjust-mode))
 - `np` to create a New Point and enter translate-adjust mode to move it. See the [[Scripting|Scripting]] page for more information on Points.
 - `nld`, `nlp`, `nls` to create a new Directional-Light, Positional-Light, or Spot-Light. See the [[Lighting|Lighting]] page.
-- `im path/to/mesh Enter` to import a mesh from a 3d model file. The model must be in the the `meshes` subdirectory of the [[game directory|Game-Directory]]. The file extension should not be given. Even if you are on Windows you must use `/` as a path separator and match the case of the file name.
+- `im path/to/mesh Enter` to import a mesh from a 3d model file. The model must be in the the `meshes` subdirectory of the [[game directory|Game-Directory]]. The file extension should not be given. Even if you are on Windows you must use `/` as a path separator and match the case of the file name. Currently only `.obj` files can be imported.
 - Left click to select objects; hold shift to select multiple.
 - `mv` to switch to Vertex select mode, `mf` for Face select and `mo` for Object select mode (default)
 - `a` to select none or All objects
