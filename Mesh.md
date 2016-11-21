@@ -1,4 +1,4 @@
-In the editor, meshes are represented by `threelib.edit.objects.SolidMeshObject`. Create them with `nb`.
+In the editor, meshes are represented by `threelib.edit.objects.SolidMeshObject`. Create them with `nb`, or import them from a file (relative to the `meshes` subdirectory of the [[game directory|Game-Directory]] with `im path/to/mesh Enter`.
 
 Meshes created in the editor generate:
 - An [[entity|Scripting]] with optional scripts
