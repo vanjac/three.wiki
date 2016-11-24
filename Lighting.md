@@ -1,6 +1,6 @@
 Lights are used to illuminate the geometry of the game world. Without lights everything will be fully lit.
 
-three currently supports lights but not shadows. Lights are also only applied to the vertices of faces, so large faces will have unrealistic lighting.
+three currently supports lights but not shadows. Lights are also only applied to the vertices of faces - faces above a certain area (by default 144, can be changed with `world.renderMeshSubdivideSize`) will be automatically subdivided for more realistic lighting.
 
 There are three types of lights (see the [[Editor Interface|Editor-Interface]] page for how to create them):
 - Directional lights represent lights that are positioned an infinite distance away. Their position in the editor doesn't matter. Create them with `nld`.
