@@ -1,4 +1,4 @@
-This is a work in progress.
+This is a work in progress. The tutorial is only supposed to get you started with a new game. After you complete it, go back to the [[Home|Home]] page and look through the rest of the documentation.
 
 # Install three
 Make sure three is fully installed. Check the [[installation instructions|Installation]] page.
