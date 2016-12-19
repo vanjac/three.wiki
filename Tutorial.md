@@ -27,7 +27,7 @@ The box is going to be a floor to walk on, so it should be long, wide, and short
 # Create a point
 We're going to create a point for the player start position. Type `np` to create a New Point and enter Adjust Mode to move it. Like boxes, points are created wherever the pink square is.
 
-Position the point above the floor. The point represents the camera, so it should be at or above eye level so the player lands on the box and doesn't fall through it. The simulated player's eye level is 17 units above its feet (the units are supposed to be decimeters), so place the point 17 units or more above the box. At the bottom of the screen is the Status Bar, which will show the position of the point.
+Position the point above the floor. The point represents the camera, so it should be at or above eye level so the player lands on the box and doesn't fall through it. The simulated player's eye level is 17 units above its feet (the units are supposed to be decimeters), so place the point 17 units or more above the box. At the bottom of the screen is the Status Bar, which will show the position of the point (it may show the "relative" position, which is the position relative to where it was created from; press `r` to switch the display to "absolute" position).
 
 # Create a player
 The point doesn't do anything yet. Press Enter to open the point's [[Properties|propsTemp.txt]] - they should open in a text editor. Change the line `constructor=` to `constructor=makePlayer()`. Then save the file, close it, and press `u` in the editor to update the Properties of the object.
