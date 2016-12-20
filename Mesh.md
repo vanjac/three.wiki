@@ -15,11 +15,11 @@ Meshes have [[the same properties for scripting as Points|Scripting#properties]]
 - `generateCollision`: Whether a `threelib.sim.playerPhysics.CollisionMesh` should be created as a child of the Entity, allowing the player to walk on and collide with the mesh.
 - `collisionEnabled`: Whether collision is enabled for the CollisionMesh. This value can change during the game.
 - `isSolid`: Whether the CollisionMesh should block player movement. If False, the player can move through the object (`floorStartTouchAction` will be called when it starts touching the object and `floorEndTouchAction` when it stops).
-- `floorStartTouchAction`: Python code that is called when the player starts walking on this object
-- `floorEndTouchAction`: Python code that is called when the player stops walking on this object
-- `ceilingCollideAction`: Python code that is called when the player's head hits this object
+- `floorStartTouchAction`: Python code that is called when the player starts walking on this object. The variable "self" will hold the parent entity of this mesh.
+- `floorEndTouchAction`: Python code that is called when the player stops walking on this object. The variable "self" will hold the parent entity of this mesh.
+- `ceilingCollideAction`: Python code that is called when the player's head hits this object. The variable "self" will hold the parent entity of this mesh.
 - `wallCollideAction`: Python code that is called when the player tries to walk into the side of this object
 
 - `generateRayCollision`: Whether a `threelib.sim.rayCollision.RayCollisionMesh` should be created as the child of the entity, allowing ray collision tests like the player "use" button to collide with the object.
 - `rayCollisionEnabled`: Whether ray collision is enabled for the RayCollisionMesh. This value can change during the game.
-- `useAction`: The action that should be run when the player looks towards the RayCollisionMesh for this object and pressed the "use" button. This is not built in to the editor, but expected to be added in script using ray collision.
+- `useAction`: The action that should be run when the player looks towards the RayCollisionMesh for this object and pressed the "use" button. This is not built in to the editor, but expected to be added in script using ray collision. The variable "self" will hold the parent entity of this mesh.
