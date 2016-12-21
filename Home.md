@@ -13,6 +13,8 @@ To start three, type `python3 three.py path/to/game/dir mapName`. `mapName` is r
 ## Run Mode
 By default, three starts in Run Mode, which starts the game with the specified map. While the game is running the mouse will be locked in the window and hidden. Press escape to unlock and show the mouse if you would like to close the window.
 
+Add the `-fullscreen` flag to run in fullscreen.
+
 ## Edit Mode
 To start the map editor, add the `-edit` flag.
 
