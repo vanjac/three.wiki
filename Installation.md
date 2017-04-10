@@ -13,6 +13,7 @@ Tested on Windows 10.
     - Restart your computer.
   - Follow the instructions [here](http://pyopengl.sourceforge.net/documentation/installation.html).
     - PyOpenGL_accelerate seems to have installation problems on Windows. It is optional.
+  - If you get a `NullFunctionError` from PyOpenGL when you run three, first make sure that you installed freeglut correctly as described above, and restarted your computer. If it still doesn't work, uninstall PyOpenGL and PyOpenGL_accelerate and install them from [here](http://www.lfd.uci.edu/~gohlke/pythonlibs/#pyopengl) instead.
 - Install pyautogui: 
   - Make sure you have installed pillow first.
   - Follow the Windows instructions [here](https://pyautogui.readthedocs.io/en/latest/install.html).
