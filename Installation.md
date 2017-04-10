@@ -1,6 +1,6 @@
 three requires at least Python 3.4.
 
-Please let me know if you test these instructions, successfully or not, on another OS version.
+Please let me know through the Issues page if you test these instructions, successfully or not.
 
 # Windows installation
 Tested on Windows 10.
