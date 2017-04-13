@@ -1,6 +1,6 @@
-three requires at least Python 3.4, but the [latest version](https://www.python.org/downloads/) of Python 3.x is recommended.
-
 Please let me know through the Issues page if you test these instructions, successfully or not.
+
+three requires at least Python 3.4, but the [latest version](https://www.python.org/downloads/) of Python 3.x is recommended. You will need to download the [latest version of three](https://github.com/vanjac/three/archive/master.zip) also. Then find the instructions for your OS below to install the necessary Python packages.
 
 # Windows installation
 Tested on Windows 10.
