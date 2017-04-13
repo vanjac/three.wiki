@@ -32,7 +32,7 @@ Position the point above the floor. The point represents the camera, so it shoul
 # Create a player
 The point doesn't do anything yet. Press Enter to open the point's [[Properties|propsTemp.txt]] - they should open in a text editor. Change the line `constructor=` to `constructor=makePlayer()`. Then save the file, close it, and press `u` in the editor to update the Properties of the object.
 
-The `constructor` line is supposed to be Python code that returns an Entity. See the [[Scripting|Scripting]] page for more info.
+The `constructor` line is supposed to be Python code that returns an Entity. `makePlayer()` is one of the functions that comes with the included `gameDirTemplate` - it automatically adds keyboard/mouse controls and has default values for some properties of the player. See the [[Scripting|Scripting]] page for more info.
 
 # Try the game
 First, save the map. three will *NOT* warn you if you have unsaved changes. Type ``` ` ``` to save.
