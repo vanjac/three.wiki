@@ -1,4 +1,4 @@
-three requires at least Python 3.4.
+three requires at least Python 3.4, but the [latest version](https://www.python.org/downloads/) of Python 3.x is recommended.
 
 Please let me know through the Issues page if you test these instructions, successfully or not.
 
