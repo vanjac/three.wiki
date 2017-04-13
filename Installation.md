@@ -17,6 +17,8 @@ Tested on Windows 10.
 - Install pyautogui: 
   - Make sure you have installed pillow first.
   - Follow the Windows instructions [here](https://pyautogui.readthedocs.io/en/latest/install.html).
+- Install pyaudio:
+  - Follow the Windows instructions [here](https://people.csail.mit.edu/hubert/pyaudio/#downloads).
 
 # Mac installation
 Tested on OS X 10.11.6.
@@ -27,6 +29,8 @@ Tested on OS X 10.11.6.
 - Install pyautogui: 
   - Make sure you have installed pillow first.
   - Follow the Mac instructions [here](https://pyautogui.readthedocs.io/en/latest/install.html).
+- Install pyaudio:
+  - Follow the Mac instructions [here](https://people.csail.mit.edu/hubert/pyaudio/#downloads).
 
 # Linux installation
 Tested on Fedora 24 and openSUSE Leap 42.1.
@@ -41,3 +45,5 @@ If you have problems with pip "Permission denied" errors on any of these steps, 
   - Follow the Linux instructions [here](https://pyautogui.readthedocs.io/en/latest/install.html).
     - The instructions refer to `python3-tk`, which may be called `python3-tkinter` instead; and `python3-dev`, which may be called `python3-devel` instead. 
     - If you get an Xlib error on the last step, type `xhost +` before you try to install it again. ([reference](https://ubuntuforums.org/showthread.php?t=2290602)). This problem can also occur if you try to run pip as the superuser - instead of doing that, try using the `--user` flag for pip.
+- Install pyaudio:
+  - Follow the instructions [here](https://people.csail.mit.edu/hubert/pyaudio/#downloads).
