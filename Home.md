@@ -2,11 +2,11 @@ Welcome to the three wiki! three is a 3d game engine with a map editor, written 
 
 Instructions to install three are [[here|Installation]].
 
-After you install, you should try the [[Tutorial|Tutorial]].
+After you install, you could try the [[Tutorial|Tutorial]] to learn how to use the map editor, or you could try an example game (see below).
 
 # Starting
 
-To use three, you need a [[game directory|Game-Directory]] to work with. Game directories contain all the data needed for a complete game, including maps, textures, materials, and scripts. See the [[Game Directory|Game-Directory]] page for more information. A sample game directory with some useful materials has been included in the `gameDirTemplate` directory.
+To use three, you need a [[game directory|Game-Directory]] to work with. Game directories contain all the data needed for a complete game, including maps, textures, materials, and scripts. See the [[Game Directory|Game-Directory]] page for more information. I've made an [example game](https://github.com/vanjac/three-demo-2), and there's also an included template game directory with some useful materials (`gameDirTemplate`) that you could copy to make your own game.
 
 To start three, type `python3 three.py path/to/game/dir mapName`. `mapName` is relative to the `maps` folder in the game directory; if the map does not exist, it will be created. You can also specify a map number instead - this will look up names in [[maps.txt|Game-Directory]] (starts at 1).
 
