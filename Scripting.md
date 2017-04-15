@@ -19,6 +19,7 @@ Common properties for all types of objects.
 - `name`: The name of the object. If you assign a constructor, this name will be available as a variable to all scripts.
 - `script`: A script that will be run before the Entity is created
 - `constructor`: If provided, this will be used to create the entity. This should be a expression that returns an Entity. If not provided, a default one may be used instead.
+- `templateName`: If set, the object will not be added to the world at the start. Instead a variable with this name will be set to the EditorObject. You can then add a copy of the object to the world at any time by calling `world.addObjects( [yourTemplateName] )`.
 
 # The camera
 The camera is a special Entity in the game world - it points towards the view that is shown on the screen. You can create one by making a Point in the editor and giving it the name `cam`, optionally with extra scripts. By default, an Entity at the origin facing positive-X is used.
