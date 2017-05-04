@@ -11,6 +11,7 @@ Meshes have [[the same properties for scripting as Points|Scripting#properties]]
 
 - `generateVisibleMesh`: Whether a `threelib.sim.graphics.RenderMesh` should be created as a child of the Entity, allowing the mesh to be visible in the game.
 - `visible`: Whether the RenderMesh should be drawn. This value can change during the game.
+- `staticVisibleMesh`: If True, the RenderMesh will never change (it can still move and rotate, but vertices and texture coordinates can't change). When this is True the mesh can be drawn *much* more efficiently.
 
 - `generateCollision`: Whether a `threelib.sim.playerPhysics.CollisionMesh` should be created as a child of the Entity, allowing the player to walk on and collide with the mesh.
 - `collisionEnabled`: Whether collision is enabled for the CollisionMesh. This value can change during the game.
