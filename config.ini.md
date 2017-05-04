@@ -10,7 +10,14 @@ This section is for mapping specific keyboard/mouse buttons to game controls. Th
 - `mouse_left`
 - `mouse_middle`
 - `mouse_right`
-- `key('q')
+- `key('q')`
 
 ## [axes] section
-TODO
+Axes (in this case the plural of axis, not axe) are used for continuous numerical input. This section has the same structure as the buttons section. Key names here correspond to keys in `world.axisInputs`. Some examples:
+- `mouse_x`
+- `mouse_y`
+- `mouse_x * 0.5`
+- `ButtonAxis(key('q')) # 0 when pressed, 1 when released`
+- `ButtonAxis(key('q'), 5, 10) # 10 when pressed, 5 when released`
+- `ButtonAxis(nameOfButton)`
+- `ButtonAxis(key('d')) - ButtonAxis(key('a'))`
