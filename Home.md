@@ -34,7 +34,4 @@ Other tutorials:
 - [[Lighting]]
 - [[Sky]]
 - [[Overlay]]
-
-Things to add:
-- Expand the [[Audio]] page
-- Ray collision tutorial
+- [[Ray collision]]
