@@ -1,5 +1,7 @@
 The built in Sphinx documentation is a useful reference for the scripting interface - see the README.
 
+Scripts by default have many of the important `threelib` modules already imported.
+
 # The World
 `world` is a special variable available to scripts that is set to the current [[World|World]]. Through the world, you can add global python scripts, and links to script files in the [[game directory|Game-Directory]].
 
