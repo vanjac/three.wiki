@@ -34,3 +34,8 @@ Other tutorials:
 - [[Lighting]]
 - [[Sky]]
 - [[Overlay]]
+
+Things to add:
+- Expand the [[Audio]] page
+- Finish the [[config.ini]] page
+- Ray collision tutorial
