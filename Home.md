@@ -30,6 +30,7 @@ The [[Editor Interface|Editor-Interface]] page describes the user interface and 
 The [[Scripting|Scripting]] page describes how to use Python for game scripts.
 
 Other tutorials:
+- [[Audio]]
 - [[Lighting]]
 - [[Sky]]
 - [[Overlay]]
