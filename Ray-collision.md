@@ -1,0 +1,1 @@
+The ray collision utility functions can, given a point and a direction, find the first mesh the ray hits. See the Sphinx documentation for `threelib.world.World` for more information.
