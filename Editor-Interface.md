@@ -38,7 +38,7 @@ When in adjust mode (see [Adjust Mode](#adjust-mode)), the status bar will show:
 ## General
 - `Esc` to cancel any operations
 - `` ` `` to save
-- Right click, then use the mouse and `WASDQE` keys to fly around. Use the mouse wheel to control fly speed.
+- Right click, then use the mouse and `WASDQE` keys to fly around. Use the mouse wheel or `-`/`=` keys to control fly speed (mouse wheel doesn't work on Mac).
 - `nb` to create a New [[Box|Mesh]] and enter translate-adjust mode to move it (see [Adjust Mode](#adjust-mode))
 - `np` to create a New Point and enter translate-adjust mode to move it. See the [[Scripting|Scripting]] page for more information on Points.
 - `nld`, `nlp`, `nls` to create a new Directional-Light, Positional-Light, or Spot-Light. See the [[Lighting|Lighting]] page.
