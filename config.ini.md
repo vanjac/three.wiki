@@ -6,7 +6,11 @@
 - `farclip`: The distance of the far clip plane
 
 ## [buttons] section
-TODO
+This section is for mapping specific keyboard/mouse buttons to game controls. The key names can be anything, and correspond to keys in `world.buttonInputs`. The values are python expressions. Here are some examples:
+- `mouse_left`
+- `mouse_middle`
+- `mouse_right`
+- `key('q')
 
 ## [axes] section
 TODO
