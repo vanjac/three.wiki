@@ -29,6 +29,11 @@ The [[Editor Interface|Editor-Interface]] page describes the user interface and 
 
 The [[Scripting|Scripting]] page describes how to use Python for game scripts.
 
+Basics:
+- [[Mesh]]
+- [[Camera]]
+- [[Materials]]
+
 Other tutorials:
 - [[Audio]]
 - [[Lighting]]
