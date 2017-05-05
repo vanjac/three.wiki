@@ -27,18 +27,18 @@ The box is going to be a floor to walk on, so it should be long, wide, and short
 # Create a point
 We're going to create a point for the player start position. Type `np` to create a New Point and enter Adjust Mode to move it. Like boxes, points are created wherever the pink square is.
 
-Position the point above the floor. The point represents the camera, so it should be at or above eye level so the player lands on the box and doesn't fall through it. The simulated player's eye level is 17 units above its feet by default (the units are decimeters, but you can change all this through [[Scripting]]), so place the point 17 units or more above the box. At the bottom of the screen is the Status Bar, which will show the position of the point as you move it - you can press `r` to toggle between "absolute" coordinates and "relative" coordinates, which are relative to where you started moving it from.
+Position the point above the floor. The point represents the [[camera]], so it should be at or above eye level so the player lands on the box and doesn't fall through it. The simulated player's eye level is 17 units above its feet by default (the units are decimeters, but you can change all this through [[scripting]]), so place the point 17 units or more above the box. At the bottom of the screen is the Status Bar, which will show the position of the point as you move it - you can press `r` to toggle between "absolute" coordinates and "relative" coordinates, which are relative to where you started moving it from.
 
 # Create a player
-The point doesn't do anything yet. Press Enter to open the point's [[Properties|propsTemp.txt]] - they should open in a text editor. Change the line `constructor=` to `constructor=makePlayer()`. Then save the file, close it, and press `u` in the editor to update the Properties of the object.
+The point doesn't do anything yet. Press Enter to open the point's [[properties|propsTemp.txt]] - they should open in a text editor. Change the line `constructor=` to `constructor=makePlayer()`. Then save the file, close it, and press `u` in the editor to update the Properties of the object.
 
-The `constructor` line is supposed to be Python code that returns an Entity. `makePlayer()` is one of the functions that comes with the included `gameDirTemplate` - it automatically adds keyboard/mouse controls and has default values for some properties of the player. See the [[Scripting|Scripting]] page for more info.
+The `constructor` line is supposed to be Python code that returns an Entity. `makePlayer()` is one of the functions that comes with the included script in `gameDirTemplate` - it automatically adds keyboard/mouse controls and has default values for some properties of the player. See the [[Scripting|Scripting]] page for more info.
 
 # Try the game
-First, save the map. three will *NOT* warn you if you have unsaved changes. Type ``` ` ``` to save.
+First, save the map. The editor will *NOT* warn you if you have unsaved changes. Type ``` ` ``` to save.
 
 Close the window, and in the terminal type `python3 three.py path/to/your/game/dir 1`. This is the same command that you used to start the editor, but without the `-edit` flag, so it will start the game instead. If everything worked you should be able to look with the mouse, walk on the floor that you created with the `WASD` keys, fall off the floor, and jump using the Space bar.
 
 While you are in the game, the mouse is hidden. Press Escape to show the mouse; click in the game window to hide it again. When you are done press Escape and close the window.
 
-I will add more later...
+For more information, check the links at the [[Home]] page.
