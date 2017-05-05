@@ -24,4 +24,4 @@ Axes (in this case the plural of axis, not axe) are used for continuous numerica
 - `ButtonAxis(key('q'))`: 0  when pressed, 1 when released
 - `ButtonAxis(key('q'), 5, 10)`: 10 when pressed, 5 when released
 - `ButtonAxis(nameOfButton)`
-- `ButtonAxis(key('d')) - ButtonAxis(key('a'))`
+- `ButtonAxis(key('d')) - ButtonAxis(key('a'))`: 1 when D is pressed, -1 when A is pressed
