@@ -16,6 +16,7 @@ This section is for mapping specific keyboard/mouse buttons to game controls. Th
 - `key('\n')`: Enter
 - `key('\b')`: Backspace or delete
 - `key('\t')`: Tab
+- `key('w') | up`: W or Up Arrow
 
 ## [axes] section
 Axes (in this case the plural of axis, not axe) are used for continuous numerical input. This section has the same structure as the buttons section. Key names here correspond to keys in `world.axisInputs`. Some examples:
