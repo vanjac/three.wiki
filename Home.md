@@ -25,13 +25,11 @@ You should keep the terminal window that you used to start three open. It is use
 # More Information
 There's a [[Tutorial|Tutorial]] to get started with the editor.
 
-The [[Editor Interface|Editor-Interface]] page describes the user interface and keyboard shortcuts of the map editor.
-
-The [[Scripting|Scripting]] page describes how to use Python for game scripts.
-
 Basics:
+- [[Editor Interface]]: the user interface and keyboard shortcuts of the map editor
 - [[Mesh]]
 - [[Camera]]
+- [[Scripting]]: using Python for game scripting
 - [[Materials]]
 
 Other tutorials:
