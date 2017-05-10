@@ -1,3 +1,5 @@
+Update for version 1.0.1 in progress...
+
 # HUD
 
 On the screen you will see:
@@ -14,19 +16,17 @@ When you select an object some more indicators will appear:
 
 ## Status bar
 
-By default, the status bar will show:
-- The selection mode (Object/Face/Vertex) and the number of things selected
+The status bar has two lines. The first shows logging and important messages (the same that are printed to the terminal). The second has information about the currently selected objects:
+- The number of objects selected
 - Information about the selected object
-  - For objects, the position (`Pos`), rotation (`Rot`), and dimensions (`Dim`) of the object
+  - For objects, the type, name, position (`Pos`), rotation (`Rot`), and dimensions (`Dim`) of the object
   - For faces, the material name, and its translation (`Shift`), rotation, and scale
   - For vertices, the position of the vertex
-- The current material name (`Paint`)
-- The position where new objects will be created (`Create`)
+- The keyboard shortcut for any toolbar button you hover over
 - The current command being typed, if it is more than a single keystroke
 - Occasionally additional instructions
 
 When in adjust mode (see [Adjust Mode](#adjust-mode)), the status bar will show:
-- A description of what is being adjusted
 - The values of the X, Y, and Z axes. If in relative mode, these will be relative to the starting position; if in absolute mode, these will be absolute numbers.
 - The two selected axes to adjust
 - The grid size
