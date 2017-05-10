@@ -8,10 +8,10 @@ three uses Python scripting. Scripts can be stored in the `scripts` directory of
 
 There are 2 main types of objects in the editor: [[Meshes|Mesh]] and Points. Meshes take up space and can have materials assigned to their faces. Points are normally invisible to the player, but through the parent-child system they can control other objects, and you can assign custom scripts to them. See the [[List of Editor Objects|List-of-Editor-Objects]] page for a full list of object types, with more details.
 
-There are various tools available in the editor to control the creation of Entities in the World. Setting the parents and children of objects (using the `t` command and others, see [[Editor Interface|Editor-Interface#general]]) will cause the same parent-child relationships to be set up in the game world.
+There are various tools available in the editor to control the creation of Entities in the World. Setting the parents and children of objects (using the `Set Parent` button, see [[Editor Interface|Editor-Interface#general]]) will cause the same parent-child relationships to be set up in the game world.
 
 # Properties
-Through an object's properties (viewed by pressing `Enter` and updated with `u`, see [[Editor Interface|Editor-Interface#general]]) you can control the behavior of Entities generated from the objects. A list of properties common to all types of Entities is below. Look at the pages for [[specific editor objects|List-of-Editor-Objects]] for more properties specific to those objects.
+Through an object's properties (viewed by clicking `Properties` or pressing `Enter` and updated with `Update` / `u`, see [[Editor Interface|Editor-Interface#general]]) you can control the behavior of Entities generated from the objects. A list of properties common to all types of Entities is below. Look at the pages for [[specific editor objects|List-of-Editor-Objects]] for more properties specific to those objects.
 
 - `position`: The position of the object in 3d space
 - `rotation`: The orientation of the object about the X, Y, and Z axes
