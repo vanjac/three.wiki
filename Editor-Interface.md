@@ -1,5 +1,3 @@
-Update for version 1.0.1 in progress...
-
 # HUD
 
 On the screen you will see:
