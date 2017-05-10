@@ -20,8 +20,6 @@ To start the map editor, add the `-edit` flag.
 
 Try navigating to the root of this repository and typing `python3 three.py gameDirTemplate 1 -edit`. If a window appears with green and blue lines and some text at the bottom, it worked.
 
-You should keep the terminal window that you used to start three open. It is used for messages and errors.
-
 # More Information
 There's a [[Tutorial|Tutorial]] to get started with the editor.
 
