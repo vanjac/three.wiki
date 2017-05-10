@@ -2,10 +2,10 @@ Lights are used to illuminate the geometry of the game world. Without lights eve
 
 three currently supports lights but not shadows. Lights are also only applied to the vertices of faces - faces above a certain area (by default 144, can be changed with `world.renderMeshSubdivideSize`) will be automatically subdivided for more realistic lighting.
 
-There are three types of lights (see the [[Editor Interface|Editor-Interface]] page for how to create them):
-- Directional lights represent lights that are positioned an infinite distance away. Their position in the editor doesn't matter. Create them with `nld`.
-- Positional lights emit light from a single point in all directions. Their direction in the editor doesn't matter. Create them with `nlp`.
-- Spot lights emit light from a single point in a certain direction. The light spreads out in a cone shape. Create them with `nls`.
+There are three types of lights. They can be created with the `Light`, `Direction`, and `Spot` buttons on the `New` panel. (see the [[Editor Interface|Editor-Interface]] page for details):
+- Directional lights represent lights that are positioned an infinite distance away. Their position in the editor doesn't matter.
+- Positional lights emit light from a single point in all directions. Their direction in the editor doesn't matter.
+- Spot lights emit light from a single point in a certain direction. The light spreads out in a cone shape.
 
 In the editor, lights are represented by `threelib.edit.objects.DirectionalLightObject` and `PositionalLightObject` and `SpotLightObject`. In the game they are represented by `threelib.sim.lighting.DirectionalLight` and `PositionalLight` and `SpotLight`. In the game [[World|World]], lights are stored in the `directionalLights`, `positionalLights`, and `spotLights` lists - see the `threelib.world.World` documentation.
 
