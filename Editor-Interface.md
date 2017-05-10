@@ -7,6 +7,7 @@ On the screen you will see:
 - A status bar on the bottom (see [Status bar](#status-bar))
 - Mini-axes in the bottom right corner. These show the direction you are currently looking, even when the real axes aren't visible. Red is X, green is Y, and blue is Z (Z is up).
 - A pink square showing where new objects will be created
+- A toolbar on the right side
 
 When you select an object some more indicators will appear:
 - A green square, showing the origin of the object
@@ -33,51 +34,76 @@ When in adjust mode (see [Adjust Mode](#adjust-mode)), the status bar will show:
 - `Snap` if grid snapping is enabled, `Free` otherwise
 - Whether axis lock is enabled
 
-# Controls
+# General controls
+- `Esc` to cancel any operations
+- Right click, then use the mouse and `WASDQE` keys to fly around. Use the mouse wheel or `-`/`=` keys to control fly speed (mouse wheel doesn't work on Mac).
+- Left click to select objects; hold shift to select multiple.
+
+# Toolbar
+
+The panels and buttons shown in the toolbar change depending on what you have selected. All buttons have an associated keyboard shortcut - you can hover over any button and its shortcut will appear in the status bar at the bottom of the screen.
+
+Press `Esc` to cancel any operations.
 
 ## General
-- `Esc` to cancel any operations
-- `` ` `` to save
-- Right click, then use the mouse and `WASDQE` keys to fly around. Use the mouse wheel or `-`/`=` keys to control fly speed (mouse wheel doesn't work on Mac).
-- `nb` to create a New [[Box|Mesh]] and enter translate-adjust mode to move it (see [Adjust Mode](#adjust-mode))
-- `np` to create a New Point and enter translate-adjust mode to move it. See the [[Scripting|Scripting]] page for more information on Points.
-- `nld`, `nlp`, `nls` to create a new Directional-Light, Positional-Light, or Spot-Light. See the [[Lighting|Lighting]] page.
-- `im path/to/mesh Enter` to import a mesh from a 3d model file. The model must be in the the `meshes` subdirectory of the [[game directory|Game-Directory]]. The file extension should not be given. Even if you are on Windows you must use `/` as a path separator and match the case of the file name. Currently only `.obj` files can be imported.
-- Left click to select objects; hold shift to select multiple.
-- `mv` to switch to Vertex select mode, `mf` for Face select and `mo` for Object select mode (default)
-- `a` to select none or All objects
-- `Backspace` to delete objects
-- `c` to duplicate ("Copy") selected objects and enter translate-adjust mode to move them (see [Adjust Mode](#adjust-mode))
-- `Enter` to edit the properties of selected objects using your default text editor. See the [[propsTemp.txt|propsTemp.txt]] page for a description of the syntax. When you are finished editing properties and have saved the file, press `u` ("Update") with the same objects selected to update their properties. If nothing is selected world properties will be edited. See the [[Scripting|Scripting]] page for more information on properties.
-- `g` to enter translate ("Grab") adjust mode for the selected objects (see [Adjust Mode](#adjust-mode))
-- `r` to enter Rotate adjust mode
-- `s Enter` to enter reSize adjust mode, which changes the dimensions of the selected object(s). Before pressing Enter you can type any of the letters `nsewtb` (North South East West Top Bottom). With these you can choose to resize in just one direction along an axis.
-- `Shift-s Enter` to enter Scale adjust mode. You can use the same direction letters as in Resize.
-- `o` to adjust the Origins of selected objects in adjust mode
-- `t` to set the parent of selected objects ("Tie" them to a parent). The most recently selected object will become the parent for the rest. See the [[Scripting|Scripting]] page for more information on parents and children.
-- `Shift-t` to remove the parents for all of the selected objects
-- `,` to select the parents of the selected objects. `Shift-,` to add to the existing selection.
-- `.` to select the children of the selected objects. `Shift-.` to add to the existing selection.
- 
-## Mesh Editing
+- `Save` to save the map to the same file you opened it from
+- `Objects`, `Faces`, and `Vertices` to switch between object, face, and vertex select mode
+- `Select None` or `Select All` to select all or no objects/faces/vertices in the map
+- `Properties` (shortcut `Enter`) to edit the properties of selected objects using your default text editor. See the [[propsTemp.txt|propsTemp.txt]] page for a description of the syntax. When you are finished editing properties and have saved the file, press `Update` with the same objects selected to update their properties. If nothing is selected world properties will be edited. See the [[Scripting|Scripting]] page for more information on properties.
+
+## New
+Clicking any of these buttons will create a new object at the specified location (marked by the pink square), and enter translate-adjust mode to move it (see [Adjust Mode](#adjust-mode)).
+
+- `Box` to create a new [[box mesh|Mesh]]
+- `Point` to create a new point and enter translate-adjust mode to move it. See the [[Scripting|Scripting]] page for more information on Points.
+- `Light`, `Direction`, or `Spot` to create a new light point, directional light, or spot light. See the [[Lighting|Lighting]] page.
+- `Import Mesh` to import a mesh from a 3d model file. After clicking this button or typing the shortcut you must enter the path to the file, relative to `meshes` subdirectory of the [[game directory|Game-Directory]], and press `Enter`. The file extension should not be given. Even if you are on Windows you must use `/` as a path separator and match the case of the file name. Currently only `.obj` files can be imported.
+
+## Adjust
+This panel appears when you have something selected.
+
+- `Translate` to enter translate adjust mode for the selected objects (see [Adjust Mode](#adjust-mode))
+- `Origin` to adjust the origins of selected objects in adjust mode
+- `Rotate` to enter rotate adjust mode
+- `Resize` to enter resize adjust mode, which changes the dimensions of the selected object(s). After clicking this button or typing the shortcut, you can type any of the letters `nsewtb` (North South East West Top Bottom), before pressing `Enter` to start resizing. With these letters you can choose to resize in just one direction along an axis.
+- `Scale` to enter scale adjust mode. You can use the same direction letters as in Resize.
+
+## Objects
+This panel appears when you have objects selected.
+
+- `Delete` to delete the selected objects (shortcut `Backspace`)
+- `Duplicate` to duplicate the selected objects and enter translate-adjust mode to move them (see [Adjust Mode](#adjust-mode))
+- `Set Parent` to set the parent of selected objects. The most recently selected object will become the parent for the rest. See the [[Scripting|Scripting]] page for more information on parents and children.
+- `Clear Parent` to remove the parents for all of the selected objects
+- `Parent` to select the parents of the selected objects. `+` to add to the existing selection.
+- `Children` to select the children of the selected objects. `+` to add to the existing selection.
+
+## Solid
+This panel appears when you have meshes selected.
+
+- `Clip` to "clip" the selected meshes, using a plane to slice them into 2 halves. Adjust mode is used to set a point on the clip plane, followed by the normal of the plane.
+- `Carve` to use the selected meshes to "carve" into all other meshes
+
+## Faces
+This panel appears when you have faces or meshes selected.
+
+- `Extrude` to enter adjust mode to extrude the selected faces. If objects are selected, all faces will be extruded and the original object will be deleted afterwards.
+- `Paint` to "paint" the current material on the selected faces or objects
+- `Set` to choose the current material. After clicking this button or typing the shortcut you must enter the path to the file, relative to `materials` subdirectory of the [[game directory|Game-Directory]], and press `Enter`. The file extension should not be given. Even if you are on Windows you must use `/` as a path separator and match the case of the file name. Textures can sometimes take a while to transfer to OpenGL, during which the editor will be unresponsive. See the [[Materials|Materials]] page for more information on materials and textures.
+- `Set` and then `Enter` without a file path to reload the current material's texture. Everything with that material will be updated.
+- `Translate`, `Rotate`, or `Scale` to enter translate, rotate, or scale adjust mode to align the face's material in 2 dimensions
+
+## Vertices
+This panel appears when you have exactly two vertices selected.
 
 three is designed to work with only closed, "solid" meshes. This means that you can't delete faces or create a "hole" in the mesh. Using only the built-in editing tools it should be very difficult to create non-solid mesh, but if you do note that some of the mesh editing tools will not work properly with non-solid meshes.
 
-- With the two vertices of an edge selected, `d` to Divide the edge with a new vertex
-- With two vertices selected, `Shift-d` to merge the second with the first ("undivide")
-- With two vertices selected that are on the same face but not the same edge, `e` to divide that face with an Edge connecting them
-- With two vertices of an edge selected that divides two coplanar polygons, `Shift-e` to merge the polygons and remove the edge
-- `h` to enter adjust mode to extrude the selected faces. If objects are selected, all faces will be extruded and the original object will be deleted afterwards ("Hollow").
-- `k` with meshes selected to "clip" the selected meshes, using a plane to slice them into 2 halves. Adjust mode is used to set a point on the clip plane, followed by the normal of the plane.
-- `Shift-k` to use the selected meshes to "carve" into all other meshes
+- With the two vertices of an edge selected, `Divide Edge` to divide the edge with a new vertex
+- With two vertices of an edge selected, `Join Vertices` to merge the second with the first
+- With two vertices selected that are on the same face but not the same edge, `Make Edge` to divide that face with an edge connecting them
+- With two vertices of an edge selected that divides two coplanar polygons, `Combine Faces` to merge the polygons and remove the edge
 
-## Materials
-- `Shift-p path/to/texture Enter` to choose the current material. The texture must be in the the `materials` subdirectory of the [[game directory|Game-Directory]]. The file extension should not be given. Even if you are on Windows you must use `/` as a path separator and match the case of the file name. Textures can sometimes take a while to transfer to OpenGL, during which the editor will be unresponsive. See the [[Materials|Materials]] page for more information on materials and textures.
-- `p` to "Paint" the current material on the selected faces or objects
-- `Shift-p Enter` to reload the current material's texture. Everything with that material will be updated.
-- `fg`, `fr`, or `fs` to enter translate, rotate, or scale adjust mode to align the face's material in 2 dimensions
-
-## Adjust Mode
+# Adjust Mode
 
 Adjust mode is used to translate, rotate, and scale objects. It has a completely different set of keyboard commands.
 
