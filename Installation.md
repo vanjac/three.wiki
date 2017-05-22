@@ -35,7 +35,11 @@ Tested on OS X 10.11.6.
 # Linux installation
 Tested on Fedora 24 and openSUSE Leap 42.1.
 If you have problems with pip "Permission denied" errors on any of these steps, you can try using either `sudo -H pip3 install the-package` or `pip3 install --user the-package`.
-- Install pillow: follow the instructions for Linux [here](https://pillow.readthedocs.io/en/3.0.0/installation.html#linux-installation). Then run `pip3 install pillow`.
+- Install pillow:
+  - Follow the instructions for Linux [here](https://pillow.readthedocs.io/en/3.0.0/installation.html#linux-installation).
+    - On Fedora use `dnf` instead of `yum`, if available
+    - Make sure you are installing for Python 3. For example, on Fedora install `python3-devel` instead of `python-devel`.
+  - Run `pip3 install pillow`.
 - Install PyOpenGL and PyOpenGL_accelerate:
   - First use a package manager to install `python3-dev` (or `python3-devel`), and `freeglut` (or `freeglut-devel`, or equivalent).
     - On Fedora, you might need to run `dnf install redhat-rpm-config` first.
