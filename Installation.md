@@ -44,6 +44,7 @@ If you have problems with pip "Permission denied" errors on any of these steps, 
   - First use a package manager to install `python3-dev` (or `python3-devel`), and `freeglut` (or `freeglut-devel`, or equivalent).
     - On Fedora, you might need to run `dnf install redhat-rpm-config` first.
   - Follow the instructions [here](http://pyopengl.sourceforge.net/documentation/installation.html). Replace `pip` with `pip3`.
+    - PyOpenGL_accelerate is recommended, but optional if you can't get it to install.
 - Install pyautogui: 
   - Make sure you have installed pillow first.
   - Follow the Linux instructions [here](https://pyautogui.readthedocs.io/en/latest/install.html).
