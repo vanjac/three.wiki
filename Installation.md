@@ -26,6 +26,7 @@ Tested on OS X 10.11.6.
   - Run `xcode-select --install` in a Terminal first.
   - Follow the Mac instructions [here](https://pillow.readthedocs.io/en/3.0.0/installation.html#os-x-installation).
 - Install PyOpenGL and PyOpenGL_accelerate: instructions [here](http://pyopengl.sourceforge.net/documentation/installation.html).
+  - PyOpenGL_accelerate is recommended, but optional if you can't get it to install.
 - Install pyautogui: 
   - Make sure you have installed pillow first.
   - Follow the Mac instructions [here](https://pyautogui.readthedocs.io/en/latest/install.html).
