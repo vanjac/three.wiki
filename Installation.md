@@ -19,6 +19,7 @@ Tested on Windows 10.
   - Follow the Windows instructions [here](https://pyautogui.readthedocs.io/en/latest/install.html).
 - Install pyaudio:
   - Follow the Windows instructions [here](https://people.csail.mit.edu/hubert/pyaudio/#downloads).
+  - For Python versions 3.7 or later, install from [here](https://www.lfd.uci.edu/~gohlke/pythonlibs/#pyaudio) instead.
 
 # Mac installation
 Tested on OS X 10.11.6.
