@@ -35,7 +35,7 @@ When in adjust mode (see [Adjust Mode](#adjust-mode)), the status bar will show:
 # General controls
 - `Esc` to cancel any operations
 - Right click, then use the mouse and `WASDQE` keys to fly around. Use the mouse wheel or `-`/`=` keys to control fly speed (mouse wheel doesn't work on Mac).
-- Left click to select objects; hold shift to select multiple.
+- Left click to select objects; hold shift to select multiple. Hold ctrl to select behind current selected objects.
 
 # Toolbar
 
