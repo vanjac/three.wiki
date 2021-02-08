@@ -4,6 +4,8 @@ Instructions to install three are [[here|Installation]].
 
 After you install, you could try the [[Tutorial|Tutorial]] to learn how to use the map editor, or you could try an example game (see below).
 
+![Screenshot](screenshot1.png)
+
 # Starting
 
 To use three, you need a [[game directory|Game-Directory]] to work with. Game directories contain all the data needed for a complete game, including maps, textures, materials, and scripts. See the [[Game Directory|Game-Directory]] page for more information. I've made an [example game](https://github.com/vanjac/three-demo-2), and there's also an included template game directory with some useful materials (`gameDirTemplate`) that you could copy to make your own game.
